@@ -13,6 +13,8 @@ Kaggle diabetes prediction data (not included).
 | Logistic Regression | 0.664 | 0.695 |
 | Random Forest | 0.667 | 0.700 |
 
+Note: both models reach a similar score, which suggests that these measurements carry limited signal for the diagnosis.
+
 ## Run
 
 ```
